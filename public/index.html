@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  /><title>Cutnotes · Vishnuraj Vishwakarma</title
+  ><link rel="icon" href="/favicon.svg" /><link
+    rel="stylesheet"
+    href="/style.css"
+  />
+  <body>
+    <div id="bar"></div>
+    <div id="app" aria-live="polite">
+      <div class="cutnotes-loading" role="status" aria-label="Opening Cutnotes">
+        <picture>
+          <source media="(prefers-reduced-motion: reduce)" srcset="/cut.svg" />
+          <img src="/loading.svg" width="210" height="202" alt="" fetchpriority="high" />
+        </picture>
+        <div aria-hidden="true">Cutnotes</div>
+        <div class="loading-dots" aria-hidden="true"><i></i><i></i><i></i></div>
+      </div>
+      <noscript>Please enable JavaScript to open Cutnotes.</noscript>
+    </div>
+    <dialog id="dialog"></dialog>
+    <div id="toast" role="status"></div>
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>
